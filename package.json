@@ -1,0 +1,1 @@
+{"name":"wifi-csi-lab-workspace","private":true,"scripts":{"dev":".venv/bin/python scripts/serve.py","build":"npm --prefix frontend run build","test":".venv/bin/pytest backend/tests -q"}}

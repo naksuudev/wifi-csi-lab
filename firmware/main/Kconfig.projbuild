@@ -1,0 +1,8 @@
+menu "FIELD authorized Wi-Fi network"
+    config FIELD_WIFI_SSID
+        string "Authorized 2.4 GHz access point SSID"
+        default ""
+    config FIELD_WIFI_PASSWORD
+        string "Access point password (local sdkconfig only)"
+        default ""
+endmenu
